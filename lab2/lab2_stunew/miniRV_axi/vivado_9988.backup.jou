@@ -1,0 +1,26 @@
+#-----------------------------------------------------------
+# Vivado v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Fri Apr 25 08:06:13 2025
+# Process ID: 9988
+# Current directory: F:/ComputerOrganization/lab2_stunew/miniRV_axi
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent2108 F:\ComputerOrganization\lab2_stunew\miniRV_axi\miniRV_axi.xpr
+# Log file: F:/ComputerOrganization/lab2_stunew/miniRV_axi/vivado.log
+# Journal file: F:/ComputerOrganization/lab2_stunew/miniRV_axi\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project F:/ComputerOrganization/lab2_stunew/miniRV_axi/miniRV_axi.xpr
+update_compile_order -fileset sources_1
+set_property -dict [list CONFIG.Coe_File {F:/ComputerOrganization/lab2_stunew/miniRV_axi/soft/start.dump.coe}] [get_ips blk_mem_gen_0]
+generate_target all [get_files  F:/ComputerOrganization/lab2_stunew/miniRV_axi/miniRV_axi.srcs/sources_1/ip/blk_mem_gen_0/blk_mem_gen_0.xci]
+catch { config_ip_cache -export [get_ips -all blk_mem_gen_0] }
+export_ip_user_files -of_objects [get_files F:/ComputerOrganization/lab2_stunew/miniRV_axi/miniRV_axi.srcs/sources_1/ip/blk_mem_gen_0/blk_mem_gen_0.xci] -no_script -sync -force -quiet
+launch_runs -jobs 6 blk_mem_gen_0_synth_1
+export_simulation -of_objects [get_files F:/ComputerOrganization/lab2_stunew/miniRV_axi/miniRV_axi.srcs/sources_1/ip/blk_mem_gen_0/blk_mem_gen_0.xci] -directory F:/ComputerOrganization/lab2_stunew/miniRV_axi/miniRV_axi.ip_user_files/sim_scripts -ip_user_files_dir F:/ComputerOrganization/lab2_stunew/miniRV_axi/miniRV_axi.ip_user_files -ipstatic_source_dir F:/ComputerOrganization/lab2_stunew/miniRV_axi/miniRV_axi.ip_user_files/ipstatic -lib_map_path [list {modelsim=F:/ComputerOrganization/lab2_stunew/miniRV_axi/miniRV_axi.cache/compile_simlib/modelsim} {questa=F:/ComputerOrganization/lab2_stunew/miniRV_axi/miniRV_axi.cache/compile_simlib/questa} {riviera=F:/ComputerOrganization/lab2_stunew/miniRV_axi/miniRV_axi.cache/compile_simlib/riviera} {activehdl=F:/ComputerOrganization/lab2_stunew/miniRV_axi/miniRV_axi.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+launch_simulation
+launch_simulation
+open_wave_config F:/ComputerOrganization/lab2_stunew/miniRV_axi/soc_simu_behav.wcfg
+open_wave_config F:/ComputerOrganization/lab2_stunew/miniRV_axi/soc_simu_fpu.wcfg
+source soc_simu.tcl
+save_wave_config {F:/ComputerOrganization/lab2_stunew/miniRV_axi/soc_simu_behav.wcfg}

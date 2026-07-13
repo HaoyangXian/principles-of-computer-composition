@@ -1,0 +1,8 @@
+Error in F:\计组\lab1\lab1_stu\fp_add.asm line 37 column 19: "0x800000": operand is out of range
+Error in F:\计组\lab1\lab1_stu\fp_add.asm line 44 column 19: "0x800000": operand is out of range
+Error in F:\计组\lab1\lab1_stu\fp_add.asm line 73 column 20: "1": operand is of incorrect type
+Error in F:\计组\lab1\lab1_stu\fp_add.asm line 75 column 20: "1": operand is of incorrect type
+Error in F:\计组\lab1\lab1_stu\fp_add.asm line 79 column 20: "0x7FFFFF": operand is out of range
+Error in F:\计组\lab1\lab1_stu\fp_add.asm line 80 column 20: "23": operand is of incorrect type
+Error in F:\计组\lab1\lab1_stu\fp_add.asm line 81 column 20: "31": operand is of incorrect type
+Assemble: operation completed with errors.

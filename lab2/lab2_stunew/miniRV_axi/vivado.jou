@@ -1,0 +1,61 @@
+#-----------------------------------------------------------
+# Vivado v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Fri Apr 25 08:13:52 2025
+# Process ID: 9976
+# Current directory: F:/ComputerOrganization/lab2_stunew/miniRV_axi
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent8900 F:\ComputerOrganization\lab2_stunew\miniRV_axi\miniRV_axi.xpr
+# Log file: F:/ComputerOrganization/lab2_stunew/miniRV_axi/vivado.log
+# Journal file: F:/ComputerOrganization/lab2_stunew/miniRV_axi\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project F:/ComputerOrganization/lab2_stunew/miniRV_axi/miniRV_axi.xpr
+update_compile_order -fileset sources_1
+launch_simulation
+open_wave_config F:/ComputerOrganization/lab2_stunew/miniRV_axi/soc_simu_behav.wcfg
+open_wave_config F:/ComputerOrganization/lab2_stunew/miniRV_axi/soc_simu_fpu.wcfg
+source soc_simu.tcl
+close_sim
+launch_simulation
+open_wave_config F:/ComputerOrganization/lab2_stunew/miniRV_axi/soc_simu_behav.wcfg
+open_wave_config F:/ComputerOrganization/lab2_stunew/miniRV_axi/soc_simu_fpu.wcfg
+source soc_simu.tcl
+run all
+save_wave_config {F:/ComputerOrganization/lab2_stunew/miniRV_axi/soc_simu_behav.wcfg}
+save_wave_config {F:/ComputerOrganization/lab2_stunew/miniRV_axi/soc_simu_behav.wcfg}
+close_sim
+launch_simulation
+open_wave_config F:/ComputerOrganization/lab2_stunew/miniRV_axi/soc_simu_behav.wcfg
+open_wave_config F:/ComputerOrganization/lab2_stunew/miniRV_axi/soc_simu_fpu.wcfg
+source soc_simu.tcl
+run all
+close_sim
+launch_simulation
+update_compile_order -fileset sources_1
+launch_simulation
+open_wave_config F:/ComputerOrganization/lab2_stunew/miniRV_axi/soc_simu_behav.wcfg
+open_wave_config F:/ComputerOrganization/lab2_stunew/miniRV_axi/soc_simu_fpu.wcfg
+source soc_simu.tcl
+update_compile_order -fileset sources_1
+run all
+close_sim
+launch_simulation
+launch_simulation
+open_wave_config F:/ComputerOrganization/lab2_stunew/miniRV_axi/soc_simu_behav.wcfg
+open_wave_config F:/ComputerOrganization/lab2_stunew/miniRV_axi/soc_simu_fpu.wcfg
+source soc_simu.tcl
+run all
+close_sim
+launch_simulation
+open_wave_config F:/ComputerOrganization/lab2_stunew/miniRV_axi/soc_simu_behav.wcfg
+open_wave_config F:/ComputerOrganization/lab2_stunew/miniRV_axi/soc_simu_fpu.wcfg
+source soc_simu.tcl
+run all
+close_sim
+launch_simulation
+open_wave_config F:/ComputerOrganization/lab2_stunew/miniRV_axi/soc_simu_behav.wcfg
+open_wave_config F:/ComputerOrganization/lab2_stunew/miniRV_axi/soc_simu_fpu.wcfg
+source soc_simu.tcl
+run all
+close_sim
